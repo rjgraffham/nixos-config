@@ -23,6 +23,8 @@
       "--kube-apiserver-arg oidc-username-claim=email"
       "--kube-apiserver-arg oidc-groups-claim=tags"
       "--disable=traefik"
+      "--disable=traefik-config"
+      "--disable-helm-controller"
     ];
 
     # attempt to stop pods cleanly on host shutdown, delaying host shutdown if needed

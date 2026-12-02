@@ -37,7 +37,7 @@
   };
 
   # open firewall on web ports, syncthing ports, and forgejo ssh port
-  networking.firewall.allowedTCPPorts = [ 80 443 22000 30022 ];
+  networking.firewall.allowedTCPPorts = [ 80 443 2222 22000 ];
   networking.firewall.allowedUDPPorts = [ 443 21027 22000 ];
 
 }

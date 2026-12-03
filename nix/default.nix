@@ -3,7 +3,7 @@
 {
 
   # Enable flakes explicitly - this is implicit in a flake-based config.
-  nix.settings.experimental-features = "nix-command flakes";
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # Set the NIX_PATH to point <nixpkgs> to the flake set up in the registry below.
   nix.nixPath = ["nixpkgs=flake:nixpkgs"];

@@ -32,6 +32,7 @@ in
   # enable SSH
   services.openssh = {
     enable = true;
+    enableRecommendedAlgorithms = false;  # follow upstream choices
     openFirewall = false;
     settings = {
       PermitRootLogin = "no";

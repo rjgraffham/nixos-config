@@ -15,9 +15,9 @@
   },
   "nixpkgs": {
     "url": "https://github.com/NixOS/nixpkgs",
-    "branch": "nixos-26.05",
-    "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
-    "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
-    "lastModified": 1796098639
+    "branch": "nixos-26.11",
+    "rev": "ddb397fda8b255035d717e1d2b9170f57a8edfc7",
+    "narHash": "sha256-G8xrdE/SekvMGFcFUBT6yRhWtfuewfq9tCb70HiSy3k=",
+    "lastModified": 1796208495
   }
 }

@@ -39,6 +39,9 @@ in
     };
   };
 
+  # enable mosh
+  programs.mosh.enable = true;
+
   # allow sudo without password for %wheel
   security.sudo.wheelNeedsPassword = false;
 
